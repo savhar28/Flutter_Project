@@ -12,10 +12,10 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: Text("Catalog App"),
-        backgroundColor: Colors.blue,),
+        backgroundColor: Colors.blue),
         body: Center(
           child: Container(
-            child: Text("Welcome $days days and to all with $name"),
+            child: Text("Welcome $days days to all with $name"),
               ),
         ),
         drawer: Drawer(),
